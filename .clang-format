@@ -1,0 +1,10 @@
+---
+BasedOnStyle: LLVM
+IndentWidth: 4
+---
+Language: C
+DerivePointerAlignment: false
+PointerAlignment: Right
+SortIncludes: true
+AlignConsecutiveMacros: true
+...
